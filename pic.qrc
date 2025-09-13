@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>clipboard.svg</file>
+        <file>copy.svg</file>
+        <file>cut.svg</file>
+        <file>document.svg</file>
+        <file>redo.svg</file>
+        <file>save.svg</file>
+        <file>save_as.svg</file>
+        <file>svgviewer-output.svg</file>
+        <file>undo.svg</file>
+        <file>Texteditor_icon.png</file>
+        <file>TextEditor.ico</file>
+    </qresource>
+</RCC>
